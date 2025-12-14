@@ -1,0 +1,52 @@
+@import "tailwindcss";
+
+/* Custom styles*/
+
+@layer components {
+
+  .category-card {
+    @apply relative bg-black border border-gray-800 rounded-2xl p-6
+           transition-all duration-300
+           hover:-translate-y-2 hover:border-blue-500
+           hover:shadow-[0_0_25px_rgba(239,68,68,0.35)];
+  }
+
+  .category-title {
+     @apply text-2xl font-bold text-white tracking-wide mb-3;
+  }
+
+  .category-desc {
+    @apply text-sm text-gray-400 list-disc pl-5;
+  }
+
+  .category-examples {
+    @apply font-semibold mt-4 mb-2 text-white;
+  }
+
+  .category-bike-card {
+    @apply border border-white p-2 rounded-lg shadow hover:shadow-md transition bg-gray-900;
+  }
+
+  .category-bike-name {
+    @apply text-sm font-medium text-center mt-1 text-gray-300;
+  }
+
+  .sidebar-dark {
+    @apply bg-black border-r border-gray-800 text-white;
+  }
+
+  .sidebar-item {
+    @apply w-full text-left px-4 py-3 rounded-lg
+           text-gray-300 font-medium
+           transition-all duration-200
+           hover:bg-red-600 hover:text-white;
+  }
+
+  .header-title {
+    @apply text-5xl font-extrabold tracking-widest text-white;
+  }
+
+  .header-subtitle {
+    @apply text-gray-400 mt-3 text-lg;
+  }
+}

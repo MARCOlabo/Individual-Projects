@@ -1,0 +1,3 @@
+- [ ] Fix Sidebar.jsx: Remove duplicate export and keep the correct implementation with Navigation and onCategorySelect prop.
+- [ ] Fix App.jsx: Correct the import for Sidebar from './components/Sidebar'.
+- [ ] Add functionality to App.jsx: Define categories array, add state for searchQuery and selectedCategory, pass onSearch to SearchBar and onCategorySelect to Sidebar, filter categories based on search and selection, and render dynamically in the grid.
